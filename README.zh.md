@@ -4,6 +4,10 @@
 
 DeepSeek Harness Web 界面的**使用统计看板 + 归档会话管理**插件：侧边栏「使用统计」入口打开整页看板——token 总量、会话/消息数量、活跃天数、连续天数、最常用模型六张统计卡片，GitHub 风格活跃度热力图，每日 token 按模型堆叠柱状图，模型用量环形图；侧边栏工作区列表下方新增「归档会话」区块，可查看被隐藏的归档会话（标题/时间/token 用量）并一键恢复。
 
+![看板概览：统计卡片与活跃度热力图](assets/screenshots/screenshot-1.png)
+
+![图表区：每日 Token 用量与模型占比环形图](assets/screenshots/screenshot-2.png)
+
 ## 特性
 
 - 📊 **六张统计卡片**：tokens 总量 / 会话数量 / 消息数量 / 活跃天数 / 当前连续天数 / 最常用模型（含占比）
@@ -18,7 +22,7 @@ DeepSeek Harness Web 界面的**使用统计看板 + 归档会话管理**插件�
 ## 安装
 
 ```sh
-dsh plugin --profile web add https://github.com/lbl61/dsh-usage-stats/archive/refs/tags/v1.0.0.tar.gz
+dsh plugin --profile web add https://github.com/lbl61/dsh-usage-stats/archive/refs/tags/v1.0.1.tar.gz
 ```
 
 或手动安装（bundle 形态）：

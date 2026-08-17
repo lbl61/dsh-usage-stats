@@ -4,6 +4,10 @@
 
 A **usage stats dashboard + archived-session management** plugin for the DeepSeek Harness web GUI. The sidebar「使用统计」entry opens a full-page dashboard: six stat cards (total tokens, sessions, messages, active days, current streak, top model), a GitHub-style activity heatmap, a per-model daily stacked token bar chart, and a model-usage donut. Below the workspace list a「归档会话」section lists archived (hidden) sessions with title / relative time / token usage and a one-click restore.
 
+![Dashboard overview: stat cards and the activity heatmap](assets/screenshots/screenshot-1.png)
+
+![Charts: daily token usage and the model-share donut](assets/screenshots/screenshot-2.png)
+
 ## Features
 
 - 📊 **Six stat cards**: total tokens / sessions / messages / active days / current streak / top model (with share)
@@ -18,7 +22,7 @@ A **usage stats dashboard + archived-session management** plugin for the DeepSee
 ## Install
 
 ```sh
-dsh plugin --profile web add https://github.com/lbl61/dsh-usage-stats/archive/refs/tags/v1.0.0.tar.gz
+dsh plugin --profile web add https://github.com/lbl61/dsh-usage-stats/archive/refs/tags/v1.0.1.tar.gz
 ```
 
 Manual (bundle) install:

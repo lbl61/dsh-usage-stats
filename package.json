@@ -1,12 +1,13 @@
 {
   "name": "dsh-usage-stats",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DSH 使用统计看板 + 归档会话管理：tokens/会话/消息/活跃天数/连续天数/最常用模型 + 活跃度热力图 + 每日 token 堆叠柱状图 + 模型用量环形图。Usage stats dashboard + archived-session management for the DeepSeek Harness web GUI.",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
   "files": [
     "lib",
+    "assets",
     "cordis.patch.yml",
     "dsh.plugin.json",
     "README.md",
