@@ -1,0 +1,44 @@
+{
+  "name": "dsh-usage-stats",
+  "version": "1.0.0",
+  "description": "DSH 使用统计看板 + 归档会话管理：tokens/会话/消息/活跃天数/连续天数/最常用模型 + 活跃度热力图 + 每日 token 堆叠柱状图 + 模型用量环形图。Usage stats dashboard + archived-session management for the DeepSeek Harness web GUI.",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "usage-stats",
+    "dashboard",
+    "archive"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "cordis": ">=4.0.0-rc <5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
